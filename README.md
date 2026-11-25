@@ -1,17 +1,15 @@
-# Heya, Dyslex1k 👋
+# Heya, I'm Dyslex1k 👋
 
-*This is a dumping ground for wild ideas, random fixations & things built out of pure spite*
+*This is my professional unprofessional account*
 
 ## Languages
 
 ```
-✅  Java         ████████████░░  Work forces me
-✅  Python       ██████████████  My go to
-✅  TypeScript   ████████████░░  (JS devs 👎)
-✅  C#           ██████████░░░░  Game dev
-⏳  Rust         ████░░░░░░░░░░  Soon™
+[]  Java         Work forces me
+[]  Python       My go to
+[]  TypeScript   (JS devs 👎)
+[]  Swift        Biggest pit of hell
 ```
-
-> Anything here is made out of **spite** or **disdain** for proprietary solutions. 😁
+> I Lowkey just make stuff just for the fun of it. So I may not support packages forever, tho it will go MIT or GPL for in that case
 >
-> If it exists and costs money, I've probably tried to reinvent it worse, for free.
+> I love open source and contributing, Though I do like money so if you want send me some please do!
